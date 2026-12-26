@@ -30,7 +30,7 @@
 
 | Project | What it shows | Tech |
 |---|---|---|
-| *Coming soon* | Projects will be added here as I build them | C / C++ / JavaScript |
+| [**Portfolio**](https://github.com/soumallyanaskar132-byte/Protfolio) | My personal portfolio website | Web |
 
 ---
 
